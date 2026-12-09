@@ -188,6 +188,23 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
 .toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:#222;color:#fff;padding:9px 16px;border-radius:20px;font-size:14px;opacity:0;transition:.3s;z-index:50}
 .toast.on{opacity:.92}
 @media (prefers-reduced-motion:reduce){.flip,.reveal{transition:none}.reveal{opacity:1;transform:none}}
+
+/* 누르는 것은 입체로 */
+.btnrow a{background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.03));box-shadow:0 3px 0 rgba(0,0,0,.35),0 6px 14px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.25);font-weight:600;transition:transform .08s,box-shadow .08s}
+.btnrow a::after{content:" ›";opacity:.8}
+.btnrow a:active,.cta a:active,.schools a:active,.posters a:active{transform:translateY(3px);box-shadow:0 0 0 rgba(0,0,0,.3),0 2px 6px rgba(0,0,0,.25)}
+.btnrow a.solid,.ggu .btnrow a.solid{background:linear-gradient(180deg,#f1cf6b,#c9a227);color:#1f3a5f;border-color:#f1cf6b}
+.ggu .btnrow a{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08))}
+.cta a{box-shadow:0 4px 0 rgba(0,0,0,.35),0 8px 16px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.3);transition:transform .08s,box-shadow .08s}
+.cta .p1{background:linear-gradient(180deg,#f1cf6b,#c9a227)}
+.cta .p2{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.04))}
+.posters a{box-shadow:0 4px 0 rgba(0,0,0,.35),0 10px 20px rgba(0,0,0,.3);transition:transform .08s,box-shadow .08s}
+.posters i{display:block;margin-top:6px;font-style:normal;font-size:12px;font-weight:600;color:var(--g2)}
+.posters i::after{content:" ↗"}
+.schools a,.schools div{display:block;color:inherit;text-decoration:none}
+.schools a{position:relative;background:linear-gradient(180deg,#2c5d8f,#24507a);box-shadow:0 4px 0 rgba(0,0,0,.35),0 8px 16px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.2);transition:transform .08s,box-shadow .08s}
+.schools a::after{content:"↗";position:absolute;right:12px;top:10px;color:var(--g2);font-size:14px}
+.schools a b{padding-right:14px}
 </style>
 </head>
 <body>
@@ -308,8 +325,7 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
 
     <article class="lab">
       <div class="in">
-        <div class="tag">MEDIA MINISTRY INSTITUTE</div>
-        <h3>미디어목회연구소</h3>
+        <div class="logo"><img src="img/mmi_logo.png" alt="미디어목회연구소(MMI) 로고"><div><div class="tag">MEDIA MINISTRY RESEARCH INSTITUTE</div><h3>미디어목회연구소</h3></div></div>
         <p>지역 목회자에게 미디어목회를 소개하고 정착시킵니다. 설교 한 편을 여러 콘텐츠로 넓히는 길을, 목회자가 직접 따라 하며 익힙니다.</p>
         <div class="chips"><span>AI 설교 콘텐츠</span><span>설교 영상화</span><span>유튜브·블로그 채널</span><span>예배 미디어 음향</span><span>시각 메시지·이미지</span></div>
         <div class="btnrow">
@@ -321,8 +337,8 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
 
     <h3 class="h3d">수업 · 특강</h3>
     <div class="posters">
-      <a href="img/poster_shalom.jpg"><img src="img/poster_shalom.jpg" alt="샬롬미디어목회 AI 목회 콘텐츠 집중 과정 포스터" loading="lazy"><span><em>지난 과정 · 2026. 3. 17.~4. 28.</em><br>AI 목회 콘텐츠 집중 과정(7주) · 수원</span></a>
-      <a href="img/poster_workshop.jpg"><img src="img/poster_workshop.jpg" alt="AI 설교 콘텐츠 제작 워크숍 포스터" loading="lazy"><span><em>지난 과정 · 2026. 2. 23.</em><br>AI 설교 콘텐츠 제작 워크숍 · 천안</span></a>
+      <a href="img/poster_shalom.jpg"><img src="img/poster_shalom.jpg" alt="샬롬미디어목회 AI 목회 콘텐츠 집중 과정 포스터" loading="lazy"><span><em>출강 · 파견 집중 강의</em><br>샬롬미디어목회 초청, 수원에서 7주간 AI 목회 콘텐츠 집중 과정을 맡았습니다.<i>포스터 크게 보기</i></span></a>
+      <a href="img/poster_workshop.jpg"><img src="img/poster_workshop.jpg" alt="AI 설교 콘텐츠 제작 워크숍 포스터" loading="lazy"><span><em>매월 첫 주 개강</em><br>미디어·AI 과정 · 미디어목회연구소(천안역 1번 출구)<i>포스터 크게 보기</i></span></a>
     </div>
 
     <div class="ggu">
@@ -330,20 +346,20 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
       <h3>GGU 천안 지역 지도교수</h3>
       <p>영상목회학 박사과정(D.P.M.) · 4학기 48주 · 목회 현장 실습 중심. 학교 소개, 교수진, 교육과정, 입학 안내를 브로셔로 보실 수 있습니다.</p>
       <div class="btnrow">
-        <a href="docs/ggu-brochure.pdf">GGU 학교 소개 브로셔(PDF)</a>
-        <a href="tel:01058313650">천안 지역 문의</a>
+        <a class="solid" href="docs/ggu-brochure.pdf">📘 GGU 학교 소개 브로셔(PDF)</a>
+        <a href="tel:01058313650">☎ 천안 지역 문의</a>
       </div>
     </div>
 
     <div class="schools">
-      <div><b>천안총신평생교육원</b><span>학점은행제 교수</span></div>
-      <div><b>천안총회신학</b><span>교수</span></div>
+      <a href="https://cafe.daum.net/chongsin8291" target="_blank" rel="noopener"><b>천안총신평생교육원</b><span>학점은행제 교수</span></a>
+      <a href="https://cafe.daum.net/chongsin8291" target="_blank" rel="noopener"><b>천안총회신학</b><span>교수</span></a>
       <div><b>수원신학</b><span>교수</span></div>
-      <div><b>Global Gateway University</b><span>천안 지역 지도교수</span></div>
+      <a href="http://www.goggu.us" target="_blank" rel="noopener"><b>Global Gateway University</b><span>천안 지역 지도교수</span></a>
     </div>
 
     <div class="course">
-      <h4>AI GPT 활용 교육 · 수원신학 2026-2학기</h4>
+      <h4>교육 내용(예시) · AI GPT 활용 12주</h4>
       <ol>
         <li>AI와 첫 만남</li><li>그림·영상 만들기</li><li>구글 비즈 영상</li><li>노트북LM 정리</li>
         <li>설교·교육 자료</li><li>캔바 디자인</li><li>교회 소식 만들기</li><li>말로 원고 쓰기·vStory</li>

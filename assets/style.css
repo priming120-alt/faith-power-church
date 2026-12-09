@@ -158,3 +158,8 @@ h3.sub{font-family:"Noto Serif KR",serif;color:var(--navy);font-size:17px;margin
 .ab-two div:first-child{background:#e6f1ea}
 .ab-two div:last-child{background:var(--soft)}
 .pastor .pi small{color:#9a7a14}
+/* 누르는 것은 입체로 */
+.btn{background:linear-gradient(180deg,#2c5d8f,#1f3a5f);box-shadow:0 3px 0 #13263f,0 6px 12px rgba(31,58,95,.25),inset 0 1px 0 rgba(255,255,255,.2);font-weight:600;transition:transform .08s,box-shadow .08s}
+.btn.line{background:linear-gradient(180deg,#fff,#eef3f9);box-shadow:0 3px 0 #b9c6d6,0 6px 12px rgba(31,58,95,.12)}
+.btn:active,.simple a.on:active{transform:translateY(3px);box-shadow:0 0 0 #13263f,0 2px 4px rgba(31,58,95,.2)}
+.simple a.on{box-shadow:0 2px 0 #8e1f1b}
