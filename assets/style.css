@@ -177,3 +177,5 @@ h3.sub{font-weight:700}
 .sermon-card{background:rgba(10,22,40,.62);border:1px solid rgba(241,215,158,.45);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .sermon-card .title{font-weight:900;font-size:24px}
 .sermon-card .ref{opacity:1;color:#e6ecf3}
+.toc a{font-weight:700;color:#16304f}
+.dock a{font-weight:700}
