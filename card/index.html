@@ -115,6 +115,25 @@ a{color:inherit;text-decoration:none}
 .course{margin-top:14px;background:var(--n2);border-radius:14px;padding:16px 18px;border-left:4px solid var(--g)}
 .course h4{font-family:"Noto Serif KR",serif;font-size:17px}
 .course ol{padding-left:20px;margin-top:6px;font-size:14px;color:#cfd5e3;columns:2;column-gap:18px}
+.lab .logo{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.lab .logo img{width:62px;height:auto;background:#fff;border-radius:14px;padding:7px}
+.lab .one{font-family:"Noto Serif KR",serif;font-size:16px;color:#fff;margin:10px 0 4px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.pillars div{background:rgba(255,255,255,.06);border-radius:12px;padding:10px 8px;text-align:center}
+.pillars b{display:block;font-family:"Noto Serif KR",serif;font-size:16px;color:var(--g2)}
+.pillars span{font-size:12px;color:#cfd5e3;line-height:1.45;display:block;margin-top:2px}
+.sub3{font-size:12.5px;color:#aab3c8;margin-top:12px;letter-spacing:.02em}
+.posters{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.posters a{display:block;background:var(--n2);border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
+.posters img{width:100%;display:block;aspect-ratio:1587/2245;object-fit:cover}
+.posters span{display:block;padding:8px 10px;font-size:12.5px;color:#cfd5e3;line-height:1.45}
+.posters em{font-style:normal;color:var(--g2);font-size:11.5px}
+.h3d{font-family:"Noto Serif KR",serif;font-size:18px;margin-top:26px}
+.ggu{margin-top:14px;background:linear-gradient(135deg,#168eea,#0d426b);border-radius:16px;padding:18px 20px}
+.ggu .tag{font-size:11.5px;letter-spacing:.2em;color:#cfe9ff}
+.ggu h3{font-family:"Noto Serif KR",serif;font-size:20px;margin:4px 0 6px}
+.ggu p{font-size:14px;color:#e6f2fc}
+.ggu .btnrow a{border-color:rgba(255,255,255,.6);color:#fff}
 .cta{display:flex;gap:8px;margin-top:16px}
 .cta a{flex:1;text-align:center;border-radius:12px;padding:12px;font-size:15px;font-weight:600}
 .cta .p1{background:var(--g);color:var(--n)}
@@ -190,7 +209,7 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
         </div>
         <div class="face backf">
           <img src="qr.png" alt="명함 QR 코드">
-          <div><b>연락처</b><br>010-8869-1472<br>041-622-2075<br>madettes@hanmail.net<br><b>세우는 사람을 세웁니다</b></div>
+          <div><b>연락처</b><br>010-8869-1472<br>041-6222-075<br>madettes@hanmail.net<br><b>세우는 사람을 세웁니다</b></div>
         </div>
       </div>
       <div class="hint">명함을 누르면 뒷면(QR·연락처)이 보입니다</div>
@@ -228,8 +247,9 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
     <li><b>1)</b>믿음의능력교회 담임목사</li>
     <li><b>2)</b>미디어목회연구소 · AI융합교육연구소 소장</li>
     <li><b>3)</b>천안총신평생교육원 학점은행제 교수</li>
-    <li><b>4)</b>천안총회신학 · 수원신학 교수</li>
-    <li><b>5)</b>샘물지역아동센터 운영위원장</li>
+    <li><b>4)</b>GGU(Global Gateway University) 천안 지역 지도교수</li>
+    <li><b>5)</b>천안총회신학 · 수원신학 교수</li>
+    <li><b>6)</b>샘물지역아동센터 운영위원장</li>
   </ul>
 </section>
 
@@ -259,23 +279,59 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
     <article class="lab">
       <img src="img/institute.jpg" alt="AI융합교육연구소 설립 감사예배 단체 사진" loading="lazy">
       <div class="in">
-        <div class="tag">INSTITUTE · 2026. 12. 8. 설립</div>
-        <h3>AI융합교육연구소 · 미디어목회연구소</h3>
-        <p>AI와 미디어를 목회와 신학 교육에 바르게 잇는 길을 연구하고 가르칩니다. 새로운 도구가 강단을 대신하지 않고 말씀 사역을 섬기도록, 목회자와 신학생이 직접 써 보며 배웁니다.</p>
-        <div class="chips"><span>AI 활용 설교 준비</span><span>교회 미디어·영상</span><span>디지털 주보·명함</span><span>온라인 예배·방송</span></div>
-        <div class="meta">충남 천안시 서북구 봉정로 155, 2층 · 041-622-2075</div>
+        <div class="logo"><img src="img/ai_logo.png" alt="AI융합교육연구소 로고"><div><div class="tag">AI CONVERGENCE EDUCATION INSTITUTE</div><h3>AI융합교육연구소</h3></div></div>
+        <div class="one">목회 곁에서 배운 AI, 이제 이웃 곁으로</div>
+        <p>그리스도의 주권 아래, 배움으로 사람을 잇습니다. 일반인과 복지시설, 교육기관에 AI를 보급합니다. 2026년 12월 8일 설립감사예배를 드렸습니다.</p>
+        <div class="pillars">
+          <div><b>배운다</b><span>목회자<br>AI 실습</span></div>
+          <div><b>섬긴다</b><span>지역주민<br>생활 AI</span></div>
+          <div><b>보낸다</b><span>기관·시설<br>강사 파견</span></div>
+        </div>
+        <div class="sub3">대상별 과정</div>
+        <div class="chips"><span>아동·청소년</span><span>사회복지기관</span><span>상담·교육 실무자</span><span>중장년·시니어</span><span>교회·신학교</span></div>
+        <div class="sub3">운영 방식 · 체험형 · 특강형 · 기본형 · 프로젝트형</div>
+        <div class="meta">충남 천안시 서북구 봉정로 155, 2층 · 041-6222-075 · 010-5831-3650</div>
         <div class="btnrow">
+          <a href="https://forms.gle/jb8Smb4vqhHT5K9t9">교육·협력 신청</a>
           <a href="https://map.kakao.com/?q=%EC%B6%A9%EB%82%A8%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EB%B4%89%EC%A0%95%EB%A1%9C%20155">지도 보기</a>
-          <a class="yt" href="https://www.youtube.com/@%EB%B3%B8%EB%AC%B8_lab">유튜브 · 본문 Lab</a>
         </div>
       </div>
     </article>
+
+    <article class="lab">
+      <div class="in">
+        <div class="tag">MEDIA MINISTRY INSTITUTE</div>
+        <h3>미디어목회연구소</h3>
+        <p>지역 목회자에게 미디어목회를 소개하고 정착시킵니다. 설교 한 편을 여러 콘텐츠로 넓히는 길을, 목회자가 직접 따라 하며 익힙니다.</p>
+        <div class="chips"><span>AI 설교 콘텐츠</span><span>설교 영상화</span><span>유튜브·블로그 채널</span><span>예배 미디어 음향</span><span>시각 메시지·이미지</span></div>
+        <div class="btnrow">
+          <a class="yt" href="https://www.youtube.com/@%EB%B3%B8%EB%AC%B8_lab">유튜브 · 본문 Lab</a>
+          <a href="tel:01058313650">수강 문의 010-5831-3650</a>
+        </div>
+      </div>
+    </article>
+
+    <h3 class="h3d">수업 · 특강</h3>
+    <div class="posters">
+      <a href="img/poster_shalom.jpg"><img src="img/poster_shalom.jpg" alt="샬롬미디어목회 AI 목회 콘텐츠 집중 과정 포스터" loading="lazy"><span><em>지난 과정 · 2026. 3. 17.~4. 28.</em><br>AI 목회 콘텐츠 집중 과정(7주) · 수원</span></a>
+      <a href="img/poster_workshop.jpg"><img src="img/poster_workshop.jpg" alt="AI 설교 콘텐츠 제작 워크숍 포스터" loading="lazy"><span><em>지난 과정 · 2026. 2. 23.</em><br>AI 설교 콘텐츠 제작 워크숍 · 천안</span></a>
+    </div>
+
+    <div class="ggu">
+      <div class="tag">GLOBAL GATEWAY UNIVERSITY</div>
+      <h3>GGU 천안 지역 지도교수</h3>
+      <p>영상목회학 박사과정(D.P.M.) · 4학기 48주 · 목회 현장 실습 중심. 학교 소개, 교수진, 교육과정, 입학 안내를 브로셔로 보실 수 있습니다.</p>
+      <div class="btnrow">
+        <a href="docs/ggu-brochure.pdf">GGU 학교 소개 브로셔(PDF)</a>
+        <a href="tel:01058313650">천안 지역 문의</a>
+      </div>
+    </div>
 
     <div class="schools">
       <div><b>천안총신평생교육원</b><span>학점은행제 교수</span></div>
       <div><b>천안총회신학</b><span>교수</span></div>
       <div><b>수원신학</b><span>교수</span></div>
-      <div><b>Global Gateway University</b><span>D.Min.</span></div>
+      <div><b>Global Gateway University</b><span>천안 지역 지도교수</span></div>
     </div>
 
     <div class="course">
@@ -313,10 +369,10 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
   <h2>어떻게 준비되었는가?</h2>
   <span class="a">사회복지에서 신학 박사과정까지</span>
   <ul class="edu">
-    <li><div><b>호서대학교 연합신학전문대학원</b><br><span>역사신학 · 2027년 2월 학위 취득 예정</span></div><em>Ph.D. Cand.</em></li>
-    <li><div><b>Global Gateway University</b><br><span>목회학 박사</span></div><em>D.Min.</em></li>
-    <li><div><b>대한신학대학원대학교</b><br><span>신학 석사</span></div><em>Th.M.</em></li>
-    <li><div><b>총신대학교 신학대학원</b><br><span>목회학 석사 과정 상응</span></div><em>M.Div.eq.</em></li>
+    <li><div><b>호서대학교 연합신학전문대학원</b><br><span>역사신학 전공 철학박사 · 2027년 2월 수여 예정</span></div><em>Ph.D. Cand.</em></li>
+    <li><div><b>Global Gateway University</b><br><span>영상목회학 박사 · 2025</span></div><em>D.P.M.</em></li>
+    <li><div><b>대한신학대학원대학교</b><br><span>신약신학 전공</span></div><em>Th.M.</em></li>
+    <li><div><b>총신대학교 신학대학원</b><br><span>목회학 석사 과정</span></div><em>M.Div.eq.</em></li>
     <li><div><b>호원대학교</b><br><span>사회복지학</span></div><em>BSW</em></li>
   </ul>
 </section>
@@ -334,6 +390,7 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
     <div class="linkrow">
       <a class="f" href="../">이번 주 주보</a>
       <a href="../bulletin/1206/#sermon">설교 요약</a>
+      <a href="../sermon/">설교 PPT · 원고</a>
       <a href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%EC%A0%95%EB%82%A8%EB%A9%B4%20%EC%84%9C%EB%B4%89%EB%A1%9C%201043-5">지도 보기</a>
       <a class="yt" href="https://www.youtube.com/@FaithPowerChurchTV">유튜브</a>
       <a href="http://cafe.daum.net/alter">카페</a>
@@ -348,7 +405,7 @@ a.yt:before{content:"▶ ";color:#ff4d4d}
   <span class="a">언제든 편하게 연락 주세요</span>
   <div class="contact">
     <a href="tel:01088691472"><span>휴대폰</span><b>010-8869-1472</b></a>
-    <a href="tel:0416222075"><span>연구소</span><b>041-622-2075</b></a>
+    <a href="tel:0416222075"><span>연구소</span><b>041-6222-075</b></a>
     <a href="tel:0312342705"><span>교회</span><b>031-234-2705</b></a>
     <a href="mailto:madettes@hanmail.net"><span>이메일</span><b>madettes@hanmail.net</b></a>
     <a href="https://map.kakao.com/?q=%EC%B6%A9%EB%82%A8%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EB%B4%89%EC%A0%95%EB%A1%9C%20155"><span>연구소 · 지도 보기</span><b>천안시 서북구 봉정로 155, 2층</b></a>

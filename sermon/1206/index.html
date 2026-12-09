@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이 한 가지를 잊지 말라 · 설교 PPT</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#111">
+<meta property="og:title" content="이 한 가지를 잊지 말라 · 베드로후서 3:8-13">
+<meta property="og:description" content="2026년 12월 6일 주일 설교 PPT · 믿음의능력교회 양승만 목사">
+<meta property="og:image" content="https://priming120-alt.github.io/faith-power-church/sermon/1206/s/01.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Pretendard,sans-serif;background:#111;color:#eee}
+a{color:inherit;text-decoration:none}
+.top{max-width:960px;margin:0 auto;padding:18px 16px 6px;display:flex;justify-content:space-between;align-items:end;gap:10px}
+.top b{display:block;font-size:18px}
+.top span{font-size:13px;color:#aaa}
+.top a{font-size:13px;border:1px solid #555;border-radius:18px;padding:5px 12px;white-space:nowrap}
+.viewer{max-width:960px;margin:8px auto 0;position:relative;padding:0 10px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:8px}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;scroll-snap-align:center;display:block;aspect-ratio:16/9;object-fit:contain;background:#000}
+.nav{display:flex;justify-content:center;align-items:center;gap:16px;margin:14px 0}
+.nav button{background:#2a2a2a;color:#fff;border:0;border-radius:24px;padding:10px 20px;font-size:15px;font-family:inherit;cursor:pointer}
+.nav span{font-size:14px;color:#bbb;min-width:60px;text-align:center}
+.all{max-width:960px;margin:20px auto 60px;padding:0 10px;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.all img{width:100%;display:block;border-radius:4px;cursor:pointer;opacity:.75}
+.all img.on{opacity:1;outline:2px solid #e7cf93}
+@media(max-width:560px){.all{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<div class="top"><div><span>2026. 12. 6. 주일 · 베드로후서 3:8-13</span><b>이 한 가지를 잊지 말라</b></div><a href="../">말씀 나눔</a></div>
+<div class="viewer"><div class="track" id="t"></div></div>
+<div class="nav"><button id="pv" aria-label="이전">‹ 이전</button><span id="n">1 / 16</span><button id="nx" aria-label="다음">다음 ›</button></div>
+<div class="all" id="a"></div>
+<script>
+const N=16,t=document.getElementById('t'),a=document.getElementById('a'),n=document.getElementById('n');
+for(let i=1;i<=N;i++){const f='s/'+String(i).padStart(2,'0')+'.jpg';
+ const im=new Image();im.src=f;im.alt=i+'번째 화면';im.loading=i<3?'eager':'lazy';t.appendChild(im);
+ const th=new Image();th.src=f;th.alt='';th.loading='lazy';th.onclick=()=>go(i-1);a.appendChild(th);}
+let cur=0;
+function go(k){cur=Math.max(0,Math.min(N-1,k));t.scrollTo({left:cur*t.clientWidth,behavior:'smooth'});mark()}
+function mark(){n.textContent=(cur+1)+' / '+N;[...a.children].forEach((e,i)=>e.classList.toggle('on',i==cur))}
+t.addEventListener('scroll',()=>{const k=Math.round(t.scrollLeft/t.clientWidth);if(k!=cur){cur=k;mark()}},{passive:true});
+document.getElementById('pv').onclick=()=>go(cur-1);document.getElementById('nx').onclick=()=>go(cur+1);
+document.addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(cur+1);if(e.key=='ArrowLeft')go(cur-1)});
+mark();
+</script>
+</body></html>
