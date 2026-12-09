@@ -18,7 +18,7 @@ document.addEventListener('click',e=>{
     document.querySelectorAll('[data-fitto]').forEach(function(en){
       var ko=en.parentElement.querySelector(en.getAttribute('data-fitto')); if(!ko) return;
       en.style.letterSpacing='0px';
-      var kw=ko.getBoundingClientRect().width, ew=en.getBoundingClientRect().width, n=en.textContent.length;
+      var r=document.createRange(); r.selectNodeContents(ko); var kw=r.getBoundingClientRect().width; r.selectNodeContents(en); var ew=r.getBoundingClientRect().width, n=en.textContent.length;
       if(n<2) return; var ls=(kw-ew)/(n-1);
       en.style.letterSpacing=ls+'px'; en.style.marginRight=(-ls)+'px';
     });
