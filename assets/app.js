@@ -7,6 +7,7 @@ async function sharePage(){const data={title:document.title,url:location.href};
 document.addEventListener('click',e=>{
   const a=e.target.closest('.ans');if(a){a.classList.toggle('on');return}
   const s=e.target.closest('[data-share]');if(s){e.preventDefault();sharePage();return}
+  const c=e.target.closest('[data-copy]');if(c){e.preventDefault();const v=c.dataset.copy;(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(()=>toast('계좌번호를 복사했습니다')).catch(()=>prompt('계좌번호를 복사해 주세요',v));return}
   const all=e.target.closest('.toggle-all');if(all){const list=document.querySelectorAll('.ans');const on=!all.dataset.on;
     list.forEach(x=>x.classList.toggle('on',on));all.dataset.on=on?'1':'';all.textContent=on?'답 모두 가리기':'답 모두 보기';}
 });
