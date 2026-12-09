@@ -149,7 +149,8 @@ h3.sub{font-family:"Noto Serif KR",serif;color:var(--navy);font-size:17px;margin
 .order td.v{word-break:keep-all}
 .order td.v small{word-break:keep-all}
 .ab-hero{background:linear-gradient(150deg,#1a3354 0%,#1f3a5f 50%,#24507a 100%)}
-.hero{background:#1f3a5f;border-bottom:4px solid var(--gold)}
+.hero{background:linear-gradient(180deg,rgba(22,42,70,.78) 0%,rgba(31,58,95,.5) 55%,rgba(31,58,95,.88) 100%),url(img/hero_newday.jpg) center 35%/cover no-repeat,#1f3a5f;border-bottom:4px solid var(--gold);position:relative}
+.hero .credit{position:absolute;right:10px;bottom:4px;font-size:10px;opacity:.5}
 .order td.p{font-size:14px}
 .sermon-card .label,.ab-hero small{color:#e0b84a}
 .ab-two div:first-child span{background:var(--green)}
