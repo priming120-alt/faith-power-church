@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap");
 /* 믿음의능력교회 디지털 주보·명함 공용 모양 */
 :root{
   /* GGU 브로셔 색: 남색(성경 교육) · 초록(훈련) · 상아(교회를 세움) · 파랑(열방으로) · 금 */
@@ -163,3 +164,16 @@ h3.sub{font-family:"Noto Serif KR",serif;color:var(--navy);font-size:17px;margin
 .btn.line{background:linear-gradient(180deg,#fff,#eef3f9);box-shadow:0 3px 0 #b9c6d6,0 6px 12px rgba(31,58,95,.12)}
 .btn:active,.simple a.on:active{transform:translateY(3px);box-shadow:0 0 0 #13263f,0 2px 4px rgba(31,58,95,.2)}
 .simple a.on{box-shadow:0 2px 0 #8e1f1b}
+
+/* 12-09 제목 굵게 · 1면 또렷하게 */
+h2{font-weight:900;font-size:23px;letter-spacing:-.01em;color:#16304f}
+h3.sub{font-weight:700}
+.sermon-card .title,.hero h1,.ab-vision b,.ab-two b,.pastor .pi b,.biz .bh b{font-weight:700}
+.order td.k{font-weight:700}
+.hero{background:linear-gradient(180deg,rgba(14,28,50,.86) 0%,rgba(20,40,68,.74) 45%,rgba(16,32,56,.92) 100%),url(img/hero_newday.jpg) center 35%/cover no-repeat,#1f3a5f}
+.hero h1{font-weight:900;font-size:33px;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+.hero .meta,.hero .date,.motto{opacity:1;color:#eef2f7;font-weight:500;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.hero .meta{color:#f1d79e}
+.sermon-card{background:rgba(10,22,40,.62);border:1px solid rgba(241,215,158,.45);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.sermon-card .title{font-weight:900;font-size:24px}
+.sermon-card .ref{opacity:1;color:#e6ecf3}
