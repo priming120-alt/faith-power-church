@@ -3,156 +3,381 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>양승만 목사 디지털 명함</title>
-<meta name="description" content="믿음의능력교회 담임목사 양승만 · 본문이 말하게 하는 설교, 말씀으로 시대를 다스리는 교회">
+<title>양승만 목사 · 세우는 사람을 세웁니다</title>
+<meta name="description" content="믿음의능력교회 담임목사 · 미디어목회연구소/AI융합교육연구소 소장 · 신학교 교수. 영혼을 살리는 말씀으로, 세우는 사람을 세웁니다.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#1d2f4f">
-<meta property="og:type" content="website">
+<meta name="theme-color" content="#131c33">
+<meta property="og:type" content="profile">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="양승만 목사 디지털 명함">
-<meta property="og:description" content="믿음의능력교회 담임목사">
+<meta property="og:site_name" content="양승만 목사 디지털 명함">
+<meta property="og:title" content="양승만 목사 · 세우는 사람을 세웁니다">
+<meta property="og:description" content="믿음의능력교회 담임목사 · 미디어목회연구소/AI융합교육연구소 소장 · 신학교 교수">
 <meta property="og:image" content="https://priming120-alt.github.io/faith-power-church/card/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://priming120-alt.github.io/faith-power-church/card/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/icon-192.png">
+<link rel="icon" href="img/mark_navy.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <link rel="manifest" href="card.webmanifest">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="양승만 목사 명함">
-<link rel="stylesheet" href="../assets/style.css">
+<meta name="apple-mobile-web-app-title" content="양승만 목사">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-.profile{display:flex;gap:18px;align-items:center;margin-top:18px}
-.photo{width:108px;height:132px;border-radius:14px;background:rgba(255,255,255,.12);border:1px dashed rgba(255,255,255,.5);display:grid;place-items:center;font-size:13px;text-align:center;flex:none}
-.name{font-family:"Noto Serif KR",serif;font-size:32px;margin:0}
-.name small{font-size:17px;margin-left:4px}
-.role{font-size:15px;opacity:.9}
-.big{display:flex;gap:10px;margin-top:20px}
-.big a{flex:1;text-align:center;background:#fff;color:var(--navy);text-decoration:none;border-radius:12px;padding:13px 8px;font-weight:700}
-.big a.alt{background:var(--gold);color:#fff}
-.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.quick a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none}
-.quick a b{display:block;color:var(--navy)}
-.quick a span{font-size:14px;color:var(--sub)}
-.qr{text-align:center}
-.qr img{width:200px;height:200px;background:#fff;padding:10px;border-radius:12px;border:1px solid var(--line)}
-dl.cv dt{font-weight:700;color:var(--navy);margin-top:10px}
-dl.cv dd{margin:2px 0 0}
+:root{--n:#131c33;--n2:#1f2c4d;--g:#c9a24a;--g2:#e7cf93;--iv:#f7f4ec;--ink:#1d2233;--sub:#5d6475;--ln:#e6dfcf}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;background:var(--iv);color:var(--ink);font-size:17px;line-height:1.75;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.serif{font-family:"Noto Serif KR",serif}
+.w{max-width:560px;margin:0 auto;padding:0 22px}
+
+/* ── 1. 표지: 뒤집는 명함 ── */
+.cover{background:radial-gradient(120% 80% at 80% 0%,#2a3a63 0%,var(--n) 55%,#0c1224 100%);color:#fff;padding:22px 0 34px;position:relative;overflow:hidden}
+.cover:before{content:"";position:absolute;right:-60px;top:-40px;width:260px;height:420px;background:url(img/mark_white.png) no-repeat center/contain;opacity:.05;transform:rotate(8deg)}
+.topbar{display:flex;justify-content:space-between;align-items:center}
+.topbar img{height:30px}
+.pill{border:1px solid rgba(255,255,255,.35);border-radius:30px;padding:5px 14px;font-size:13px;color:#fff;background:none;cursor:pointer}
+.stage{perspective:1400px;margin:30px auto 0;max-width:380px}
+.flip{position:relative;width:100%;aspect-ratio:9/5.4;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.flip.back{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 22px 50px rgba(0,0,0,.45);overflow:hidden}
+.front{background:linear-gradient(135deg,#fbf8f0 0%,#efe8d6 100%);color:var(--n);padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between}
+.front:after{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(var(--g),#8f6d27)}
+.front .mk{position:absolute;right:18px;top:18px;height:50px}
+.front .nm{font-family:"Noto Serif KR",serif;font-size:34px;font-weight:800;letter-spacing:.06em;line-height:1.1}
+.front .nm small{font-size:15px;font-weight:600;margin-left:6px;letter-spacing:0}
+.front .en{font-size:11px;letter-spacing:.32em;color:#8a6a2a;margin-top:4px}
+.front .tt{font-size:12.5px;line-height:1.55;color:#3a4258}
+.backf{background:var(--n);transform:rotateY(180deg);padding:18px;display:flex;gap:16px;align-items:center;border:1px solid rgba(201,162,74,.5)}
+.backf img{width:42%;border-radius:8px;background:#fff;padding:6px}
+.backf div{font-size:12.5px;line-height:1.7;color:#e9ecf4}
+.backf b{color:var(--g2);font-weight:600}
+.hint{text-align:center;font-size:12.5px;opacity:.6;margin-top:12px}
+.motto{margin-top:30px;text-align:center}
+.motto h1{font-family:"Noto Serif KR",serif;font-weight:600;font-size:27px;line-height:1.5}
+.motto h1 em{font-style:normal;color:var(--g2)}
+.motto p{font-size:13px;opacity:.7;margin-top:10px}
+.acts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:26px}
+.acts a,.acts button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 0;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;font-size:12.5px;font-family:inherit;cursor:pointer}
+.acts svg{width:22px;height:22px;stroke:var(--g2);fill:none;stroke-width:1.7}
+
+/* ── 문답 머리 ── */
+.q{padding-top:52px;padding-bottom:8px}
+.q .no{font-family:"Noto Serif KR",serif;color:var(--g);font-size:14px;letter-spacing:.2em}
+.q h2{font-family:"Noto Serif KR",serif;font-size:25px;font-weight:800;color:var(--n);line-height:1.4;margin-top:4px}
+.q .a{display:inline-block;margin-top:8px;font-size:15px;color:#7a5a1d;background:#f1e7cf;border-radius:4px;padding:2px 10px}
+
+/* ── 소개 ── */
+.portrait{position:relative;margin-top:22px}
+.portrait img{width:100%;border-radius:4px 120px 4px 4px;display:block;filter:saturate(.92) contrast(1.03)}
+.portrait .cap{position:absolute;left:-6px;bottom:22px;background:var(--n);color:#fff;padding:12px 18px;border-left:4px solid var(--g)}
+.portrait .cap b{font-family:"Noto Serif KR",serif;font-size:21px;display:block}
+.portrait .cap span{font-size:12.5px;opacity:.8}
+.intro{margin-top:22px;font-size:17.5px}
+.intro p+p{margin-top:8px}
+.roles{margin-top:18px;border-top:1px solid var(--ln)}
+.roles li{list-style:none;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--ln);font-size:15.5px}
+.roles li b{color:var(--g);font-family:"Noto Serif KR",serif;min-width:22px}
+
+/* ── 걸어온 길: 올라가는 계단 ── */
+.steps{margin-top:24px;position:relative}
+.step{position:relative;padding:0 0 18px 0;display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:start}
+.step .lv{height:56px;border-radius:12px;display:grid;place-items:center;font-family:"Noto Serif KR",serif;font-weight:800;color:#fff;font-size:18px}
+.step h3{font-family:"Noto Serif KR",serif;font-size:18px;color:var(--n);line-height:1.35;padding-top:4px}
+.step p{font-size:14.5px;color:var(--sub);margin-top:2px}
+.step:not(:last-child):after{content:"";position:absolute;left:27px;top:58px;bottom:2px;border-left:2px dotted #cdbf9c}
+.step.now .lv{box-shadow:0 0 0 4px #f1e7cf}
+.step.now h3:after{content:"지금";font-family:Pretendard,sans-serif;font-size:11px;background:var(--g);color:#fff;border-radius:10px;padding:1px 8px;margin-left:8px;vertical-align:3px}
+.verse{margin-top:14px;background:var(--n);color:#e9ecf4;border-radius:14px;padding:20px 22px;font-family:"Noto Serif KR",serif;font-size:15.5px;line-height:1.85}
+.verse b{display:block;color:var(--g2);font-size:13px;margin-top:8px;font-weight:600}
+
+/* ── 가르치는 자리 ── */
+.dark{background:var(--n);color:#fff;margin-top:52px;padding-bottom:46px}
+.dark .q h2{color:#fff}
+.dark .q .a{background:rgba(201,162,74,.18);color:var(--g2)}
+.lab{margin-top:22px;border-radius:18px;overflow:hidden;background:var(--n2);border:1px solid rgba(255,255,255,.1)}
+.lab img{width:100%;display:block}
+.lab .in{padding:18px 20px}
+.lab .tag{font-size:11.5px;letter-spacing:.2em;color:var(--g2)}
+.lab h3{font-family:"Noto Serif KR",serif;font-size:21px;margin:4px 0 6px}
+.lab p{font-size:14.5px;color:#cfd5e3}
+.lab .meta{font-size:13px;color:#aab3c8;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.chips span{font-size:13px;border:1px solid rgba(231,207,147,.45);color:var(--g2);border-radius:20px;padding:3px 11px}
+.schools{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.schools div{background:var(--n2);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px}
+.schools b{display:block;font-family:"Noto Serif KR",serif;font-size:15.5px;line-height:1.4}
+.schools span{font-size:12.5px;color:var(--g2)}
+.course{margin-top:14px;background:var(--n2);border-radius:14px;padding:16px 18px;border-left:4px solid var(--g)}
+.course h4{font-family:"Noto Serif KR",serif;font-size:17px}
+.course ol{padding-left:20px;margin-top:6px;font-size:14px;color:#cfd5e3;columns:2;column-gap:18px}
+.cta{display:flex;gap:8px;margin-top:16px}
+.cta a{flex:1;text-align:center;border-radius:12px;padding:12px;font-size:15px;font-weight:600}
+.cta .p1{background:var(--g);color:var(--n)}
+.cta .p2{border:1px solid rgba(255,255,255,.35)}
+
+/* ── 저서 ── */
+.books{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.bk{aspect-ratio:3/4.3;border-radius:3px 10px 10px 3px;padding:16px 14px 14px 20px;position:relative;color:#fff;display:flex;flex-direction:column;justify-content:space-between;box-shadow:6px 8px 18px rgba(19,28,51,.25)}
+.bk:before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.35)}
+.bk h3{font-family:"Noto Serif KR",serif;font-size:16.5px;line-height:1.45;font-weight:800}
+.bk small{font-size:11.5px;opacity:.85;line-height:1.5}
+.bk .soon{position:absolute;top:-8px;right:-6px;background:var(--g);color:var(--n);font-size:11px;font-weight:700;border-radius:10px;padding:1px 9px}
+.b1{background:linear-gradient(160deg,#1f2c4d,#0e1527)}
+.b2{background:linear-gradient(160deg,#6b1f2a,#3a0f16)}
+.b3{background:linear-gradient(160deg,#2d5a4f,#163029)}
+.b4{background:linear-gradient(160deg,#8a6a2a,#4f3b14)}
+
+/* ── 학력 ── */
+.edu{margin-top:20px}
+.edu li{list-style:none;padding:12px 0;border-bottom:1px solid var(--ln);display:flex;justify-content:space-between;gap:10px}
+.edu b{font-weight:600;font-size:15.5px}
+.edu span{font-size:13px;color:var(--sub)}
+.edu em{font-style:normal;font-family:"Noto Serif KR",serif;color:var(--g);font-weight:800;white-space:nowrap;font-size:14px}
+
+/* ── 교회 ── */
+.church{margin-top:22px;background:#fff;border:1px solid var(--ln);border-radius:18px;padding:22px}
+.church img{height:46px}
+.church p{font-size:15px;color:var(--sub);margin-top:12px}
+.linkrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.linkrow a{border:1px solid var(--n);color:var(--n);border-radius:20px;padding:7px 14px;font-size:14px}
+.linkrow a.f{background:var(--n);color:#fff}
+
+/* ── 연락 ── */
+.contact{margin-top:20px}
+.contact a{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid var(--ln)}
+.contact span{font-size:13px;color:var(--sub)}
+.contact b{font-size:16.5px;font-weight:600;color:var(--n)}
+.save{display:block;text-align:center;margin-top:20px;background:var(--n);color:#fff;border-radius:14px;padding:15px;font-weight:600}
+footer{text-align:center;padding:40px 0 100px;font-size:12.5px;color:var(--sub)}
+footer img{height:34px;opacity:.85;margin-bottom:8px}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:4px;background:rgba(19,28,51,.92);backdrop-filter:blur(8px);border-radius:40px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.dock a,.dock button{color:#fff;font-size:13px;padding:8px 14px;border-radius:30px;background:none;border:0;font-family:inherit;cursor:pointer}
+.dock .hl{background:var(--g);color:var(--n);font-weight:700}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btnrow a{border:1px solid rgba(231,207,147,.55);color:var(--g2);border-radius:20px;padding:6px 14px;font-size:13.5px}
+a.yt:before{content:"▶ ";color:#ff4d4d}
+.reveal{opacity:0;transform:translateY(18px);transition:.8s ease}
+.reveal.on{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:#222;color:#fff;padding:9px 16px;border-radius:20px;font-size:14px;opacity:0;transition:.3s;z-index:50}
+.toast.on{opacity:.92}
+@media (prefers-reduced-motion:reduce){.flip,.reveal{transition:none}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">본문 바로가기</a>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top"><span class="cross">✝</span><span><small>대한예수교장로회(합동)</small><b>믿음의능력교회</b></span></a>
-    <button class="btn-share" data-share>명함 공유</button>
+
+<!-- 표지 -->
+<header class="cover">
+  <div class="w">
+    <div class="topbar">
+      <img src="img/logo_white.png" alt="믿음의능력교회">
+      <button class="pill" data-share>명함 공유</button>
+    </div>
+
+    <div class="stage">
+      <div class="flip" id="flip" role="button" tabindex="0" aria-label="명함 뒤집기">
+        <div class="face front">
+          <img class="mk" src="img/mark_navy.png" alt="">
+          <div>
+            <div class="nm">양승만<small>목사</small></div>
+            <div class="en">YANG SEUNG MAN</div>
+          </div>
+          <div class="tt">믿음의능력교회 담임목사<br>미디어목회연구소 · AI융합교육연구소 소장<br>천안총신평생교육원 학점은행제 교수</div>
+        </div>
+        <div class="face backf">
+          <img src="qr.png" alt="명함 QR 코드">
+          <div><b>연락처</b><br>010-8869-1472<br>041-622-2075<br>madettes@hanmail.net<br><b>세우는 사람을 세웁니다</b></div>
+        </div>
+      </div>
+      <div class="hint">명함을 누르면 뒷면(QR·연락처)이 보입니다</div>
+    </div>
+
+    <div class="motto">
+      <h1>영혼을 살리는 말씀으로,<br><em>세우는 사람</em>을 세웁니다</h1>
+      <p>디모데후서 2:2</p>
+    </div>
+
+    <nav class="acts" aria-label="바로 연락">
+      <a href="tel:01088691472"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>전화</a>
+      <a href="sms:01088691472"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>문자</a>
+      <a href="mailto:madettes@hanmail.net"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg>메일</a>
+      <a href="yang-seungman.vcf" download><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>저장</a>
+    </nav>
   </div>
-  <nav class="toc" aria-label="명함 목차">
-    <a href="#about">소개</a><a href="#books">저서</a><a href="#preach">설교</a><a href="#teach">가르치는 사역</a><a href="#church">교회</a><a href="#contact">연락하기</a>
-  </nav>
 </header>
 
-<main id="main">
-<div class="hero" id="top">
-  <div class="wrap">
-    <div class="meta"><span class="todo">[한 줄 표어 확인 필요]</span></div>
-    <h1>말씀으로<br>시대를 다스리라</h1>
-    <div class="profile">
-      <div class="photo">사진<br>(세로 1장)</div>
-      <div>
-        <p class="name">양승만<small>목사</small></p>
-        <div class="role">믿음의능력교회 담임목사<br><span class="todo">[둘째 직함]</span></div>
+<main>
+<!-- 1 -->
+<section class="w q reveal" id="who">
+  <div class="no">1.</div>
+  <h2>누구인가?</h2>
+  <span class="a">말씀으로 사람을 세우는 목사</span>
+  <div class="portrait">
+    <img src="img/portrait.jpg" alt="강연하는 양승만 목사" loading="lazy">
+    <div class="cap"><b>양승만 목사</b><span>AI융합교육연구소 설립 감사예배에서 · 2026. 12. 8.</span></div>
+  </div>
+  <div class="intro">
+    <p>말씀과 성령으로 영혼을 살리시는 하나님의 일에 쓰임받아 제자와 교회를 세워 왔습니다.</p>
+    <p>지금은 신학생과 목회자를 세워, 온 땅에 그리스도의 말씀의 통치가 드러나기를 힘씁니다.</p>
+  </div>
+  <ul class="roles">
+    <li><b>1)</b>믿음의능력교회 담임목사</li>
+    <li><b>2)</b>미디어목회연구소 · AI융합교육연구소 소장</li>
+    <li><b>3)</b>천안총신평생교육원 학점은행제 교수</li>
+    <li><b>4)</b>천안총회신학 · 수원신학 교수</li>
+    <li><b>5)</b>샘물지역아동센터 운영위원장</li>
+  </ul>
+</section>
+
+<!-- 2 -->
+<section class="w q reveal" id="way">
+  <div class="no">2.</div>
+  <h2>무엇을 붙들어 왔는가?</h2>
+  <span class="a">영혼을 살리는 일</span>
+  <div class="steps">
+    <div class="step"><div class="lv" style="background:#8a96b3">①</div><div><h3>생명을 살리다</h3><p>영혼을 살리는 일이 가장 귀하고 의미 있는 일입니다.</p></div></div>
+    <div class="step"><div class="lv" style="background:#6b7a9e">②</div><div><h3>제자를 세우다</h3><p>제자 훈련으로 믿음을 삶으로 잇습니다.</p></div></div>
+    <div class="step"><div class="lv" style="background:#4d5d85">③</div><div><h3>지도자로 서다</h3><p>믿는 대로 살아가는 신행일치의 영적 지도자를 추구합니다.</p></div></div>
+    <div class="step"><div class="lv" style="background:#33436b">④</div><div><h3>교회를 세우다</h3><p>말씀으로 영혼을 깨우고 그리스도의 몸된 교회를 세웁니다.</p></div></div>
+    <div class="step now"><div class="lv" style="background:var(--n)">⑤</div><div><h3>세우는 사람을 세우다</h3><p>그 일을 이어갈 신학생과 목회자를 세웁니다.</p></div></div>
+    <div class="step"><div class="lv" style="background:var(--g)">✦</div><div><h3>온 땅을 말씀으로</h3><p>온라인과 오프라인, 온 땅에 그리스도의 말씀의 통치가 드러나기를.</p></div></div>
+  </div>
+  <div class="verse">또 네가 많은 증인 앞에서 내게 들은 바를 충성된 사람들에게 부탁하라 그들이 또 다른 사람들을 가르칠 수 있으리라<b>디모데후서 2:2</b></div>
+</section>
+
+<!-- 3 -->
+<section class="dark reveal" id="teach">
+  <div class="w q">
+    <div class="no">3.</div>
+    <h2>어디서 사람을 세우는가?</h2>
+    <span class="a">연구소와 신학교</span>
+
+    <article class="lab">
+      <img src="img/institute.jpg" alt="AI융합교육연구소 설립 감사예배 단체 사진" loading="lazy">
+      <div class="in">
+        <div class="tag">INSTITUTE · 2026. 12. 8. 설립</div>
+        <h3>AI융합교육연구소 · 미디어목회연구소</h3>
+        <p>AI와 미디어를 목회와 신학 교육에 바르게 잇는 길을 연구하고 가르칩니다. 새로운 도구가 강단을 대신하지 않고 말씀 사역을 섬기도록, 목회자와 신학생이 직접 써 보며 배웁니다.</p>
+        <div class="chips"><span>AI 활용 설교 준비</span><span>교회 미디어·영상</span><span>디지털 주보·명함</span><span>온라인 예배·방송</span></div>
+        <div class="meta">충남 천안시 서북구 봉정로 155, 2층 · 041-622-2075</div>
+        <div class="btnrow">
+          <a href="https://map.kakao.com/?q=%EC%B6%A9%EB%82%A8%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EB%B4%89%EC%A0%95%EB%A1%9C%20155">지도 보기</a>
+          <a class="yt" href="https://www.youtube.com/@%EB%B3%B8%EB%AC%B8_lab">유튜브 · 본문 Lab</a>
+        </div>
       </div>
+    </article>
+
+    <div class="schools">
+      <div><b>천안총신평생교육원</b><span>학점은행제 교수</span></div>
+      <div><b>천안총회신학</b><span>교수</span></div>
+      <div><b>수원신학</b><span>교수</span></div>
+      <div><b>Global Gateway University</b><span>D.Min.</span></div>
     </div>
-    <p style="margin-top:16px"><span class="todo">[소개 2줄: 목회 철학]</span></p>
-    <div class="big">
-      <a href="tel:0312342705">☎ 전화하기</a>
-      <a class="alt" href="yang-seungman.vcf" download>연락처 저장</a>
+
+    <div class="course">
+      <h4>AI GPT 활용 교육 · 수원신학 2026-2학기</h4>
+      <ol>
+        <li>AI와 첫 만남</li><li>그림·영상 만들기</li><li>구글 비즈 영상</li><li>노트북LM 정리</li>
+        <li>설교·교육 자료</li><li>캔바 디자인</li><li>교회 소식 만들기</li><li>말로 원고 쓰기·vStory</li>
+        <li>OBS 화면 구성</li><li>비공개 생방송</li><li>교회 소식 비서</li><li>나의 사역 결과물</li>
+      </ol>
     </div>
-  </div>
-</div>
 
-<div class="wrap">
-<section>
-  <div class="quick">
-    <a href="../bulletin/1206/"><b>이번 주 주보</b><span>예배 순서·설교 요약</span></a>
-    <a href="http://cafe.daum.net/alter"><b>교회 카페</b><span>믿음의능력교회</span></a>
-    <a href="#books"><b>저서</b><span>본문이 대지를 만든다</span></a>
-    <a href="#contact"><b>연락하기</b><span>전화·문자·메일</span></a>
-  </div>
-</section>
-
-<section id="about">
-  <h2>소개</h2>
-  <div class="card">
-    <dl class="cv">
-      <dt>학력</dt><dd><span class="todo">[학위를 순서대로]</span></dd>
-      <dt>사역</dt><dd>믿음의능력교회 담임목사<br><span class="todo">[그 밖의 사역·경력]</span></dd>
-    </dl>
-  </div>
-</section>
-
-<section id="books">
-  <h2>저서</h2>
-  <div class="card"><b>본문이 대지를 만든다</b><br><span class="todo">[부제·출판사·연도·소개 한 줄·링크]</span></div>
-  <div class="card"><b>성경적 예배학</b> (가제, 출간 예정)<br><span class="todo">[공개 여부 확인]</span></div>
-</section>
-
-<section id="preach">
-  <h2>설교</h2>
-  <p class="lead">본문의 구조가 말하게 하는 강해설교</p>
-  <div class="card">
-    <b>주일 설교 요약</b><br>매주 디지털 주보에서 설교 요약을 보실 수 있습니다.
-    <div class="btns"><a class="btn" href="../bulletin/1206/#sermon">이번 주 설교 요약</a></div>
-  </div>
-  <div class="card"><span class="todo">[올릴 설교 묶음: 연속 강해 제목, 원고 PDF 공개 여부, 유튜브 주소]</span></div>
-</section>
-
-<section id="teach">
-  <h2>가르치는 사역</h2>
-  <div class="card"><span class="todo">[AI 활용 교육 강의, AI융합교육연구소 소개 — 넣을지와 내용 확인]</span></div>
-</section>
-
-<section id="church">
-  <h2>믿음의능력교회</h2>
-  <div class="card">
-    <p>하나님의 말씀을 확증하는 교회 · 다음세대를 세우는 교회</p>
-    <p>(18519) 경기도 화성시 정남면 서봉로 1043-5 (용궁옛날맛짜장 건물)<br>주일 통합 예배 오전 11시 · 수요 성경 연구 저녁 8시</p>
-    <div class="btns">
-      <a class="btn line" href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%EC%A0%95%EB%82%A8%EB%A9%B4%20%EC%84%9C%EB%B4%89%EB%A1%9C%201043-5">지도 보기</a>
-      <a class="btn line" href="../bulletin/1206/#gather">예배와 모임 안내</a>
+    <div class="cta">
+      <a class="p1" href="mailto:madettes@hanmail.net?subject=%EA%B0%95%EC%9D%98%C2%B7%EA%B5%90%EC%9C%A1%20%EB%AC%B8%EC%9D%98">강의·교육 문의</a>
+      <a class="p2" href="tel:0416222075">연구소 전화</a>
     </div>
   </div>
 </section>
 
-<section id="contact">
-  <h2>연락하기</h2>
-  <div class="card">
-    <p>교회 전화 <a href="tel:0312342705">031-234-2705</a><br>
-    휴대폰 <span class="todo">[공개할 번호]</span><br>
-    이메일 <span class="todo">[공개할 이메일]</span></p>
-    <div class="btns">
-      <a class="btn" href="yang-seungman.vcf" download>내 휴대폰에 연락처 저장</a>
-      <button class="btn line" data-share>명함 공유</button>
-    </div>
-  </div>
-  <div class="card qr">
-    <p><b>QR 코드</b> · 상대방이 찍으면 이 명함이 열립니다</p>
-    <img src="qr.png" alt="명함 주소 QR 코드">
+<!-- 4 -->
+<section class="w q reveal" id="books">
+  <div class="no">4.</div>
+  <h2>무엇을 썼는가?</h2>
+  <span class="a">본문에서 강단으로, 강단에서 교회로</span>
+  <div class="books">
+    <div class="bk b1"><span class="soon">출간 예정</span><h3>본문의 구조가<br>설교의 구조다</h3><small>본문구조 강해설교</small></div>
+    <div class="bk b2"><span class="soon">출간 예정</span><h3>성경적<br>예배학</h3><small>개혁주의 예배의 신학·역사·실제</small></div>
+    <div class="bk b3"><h3>기독교세계관,<br>이제는 성경이다</h3><small>기독교미래교육연구소<br>2015</small></div>
+    <div class="bk b4"><h3>교회, 주일학교여<br>부흥하라</h3><small>공저 · 은혜출판사<br>2011</small></div>
   </div>
 </section>
-</div>
+
+<!-- 5 -->
+<section class="w q reveal" id="edu">
+  <div class="no">5.</div>
+  <h2>어떻게 준비되었는가?</h2>
+  <span class="a">사회복지에서 신학 박사과정까지</span>
+  <ul class="edu">
+    <li><div><b>호서대학교 연합신학전문대학원</b><br><span>역사신학 · 2027년 2월 학위 취득 예정</span></div><em>Ph.D. Cand.</em></li>
+    <li><div><b>Global Gateway University</b><br><span>목회학 박사</span></div><em>D.Min.</em></li>
+    <li><div><b>대한신학대학원대학교</b><br><span>신학 석사</span></div><em>Th.M.</em></li>
+    <li><div><b>총신대학교 신학대학원</b><br><span>목회학 석사 과정 상응</span></div><em>M.Div.eq.</em></li>
+    <li><div><b>호원대학교</b><br><span>사회복지학</span></div><em>BSW</em></li>
+  </ul>
+</section>
+
+<!-- 6 -->
+<section class="w q reveal" id="church">
+  <div class="no">6.</div>
+  <h2>어디서 섬기는가?</h2>
+  <span class="a">믿음의능력교회</span>
+  <div class="church">
+    <img src="img/logo_navy.png" alt="믿음의능력교회 FAITH POWER CHURCH">
+    <p>대한예수교장로회(합동) · 하나님의 말씀을 확증하는 교회, 다음세대를 세우는 교회<br>
+    주일 통합 예배 오전 11시 · 수요 성경 연구 저녁 8시<br>
+    경기도 화성시 정남면 서봉로 1043-5</p>
+    <div class="linkrow">
+      <a class="f" href="../">이번 주 주보</a>
+      <a href="../bulletin/1206/#sermon">설교 요약</a>
+      <a href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%EC%A0%95%EB%82%A8%EB%A9%B4%20%EC%84%9C%EB%B4%89%EB%A1%9C%201043-5">지도 보기</a>
+      <a class="yt" href="https://www.youtube.com/@FaithPowerChurchTV">유튜브</a>
+      <a href="http://cafe.daum.net/alter">카페</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="w q reveal" id="contact">
+  <div class="no">7.</div>
+  <h2>어떻게 만날 수 있는가?</h2>
+  <span class="a">언제든 편하게 연락 주세요</span>
+  <div class="contact">
+    <a href="tel:01088691472"><span>휴대폰</span><b>010-8869-1472</b></a>
+    <a href="tel:0416222075"><span>연구소</span><b>041-622-2075</b></a>
+    <a href="tel:0312342705"><span>교회</span><b>031-234-2705</b></a>
+    <a href="mailto:madettes@hanmail.net"><span>이메일</span><b>madettes@hanmail.net</b></a>
+    <a href="https://map.kakao.com/?q=%EC%B6%A9%EB%82%A8%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EB%B4%89%EC%A0%95%EB%A1%9C%20155"><span>연구소 · 지도 보기</span><b>천안시 서북구 봉정로 155, 2층</b></a>
+    <a href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%EC%A0%95%EB%82%A8%EB%A9%B4%20%EC%84%9C%EB%B4%89%EB%A1%9C%201043-5"><span>교회 · 지도 보기</span><b>화성시 정남면 서봉로 1043-5</b></a>
+  </div>
+  <a class="save" href="yang-seungman.vcf" download>내 휴대폰에 연락처 저장</a>
+</section>
 </main>
 
-<footer><div class="wrap"><b>양승만 목사</b> · 믿음의능력교회 담임목사</div></footer>
+<footer>
+  <img src="img/mark_navy.png" alt=""><br>
+  양승만 목사 · 영혼을 살리는 말씀으로, 세우는 사람을 세웁니다
+</footer>
 
 <nav class="dock" aria-label="바로가기">
-  <a href="tel:0312342705"><span>☎</span>전화</a>
-  <a href="#contact"><span>✉</span>문자·메일</a>
-  <a href="yang-seungman.vcf" download><span>👤</span>연락처 저장</a>
-  <button data-share><span>↗</span>공유</button>
+  <a href="#teach">사역</a>
+  <a href="#books">저서</a>
+  <a class="hl" href="tel:01088691472">전화</a>
+  <button data-share>공유</button>
 </nav>
+
 <script src="../assets/app.js"></script>
+<script>
+const f=document.getElementById('flip');
+const t=()=>f.classList.toggle('back');
+f.addEventListener('click',t);f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('a.yt').forEach(a=>{if(a.getAttribute('href').startsWith('__'))a.remove()});
+</script>
 </body>
 </html>
