@@ -1,0 +1,28 @@
+/* 성탄 주보 전용(12-25): 상록수 초록 · 포인세티아 붉은색 · 별빛 금색 */
+.xmas{--navy:#17402f;--navy2:#1f5a41;--soft:#e7f0e8;--cream:#fbf6ec;--line:#e6dcc6;--red:#9c1f2e;--ink:#2b2f2c;--sub:#55594f}
+.xmas .top{background:#143a2b}
+.xmas .toc a{color:var(--navy)}
+.xmas .hero{background:#0c2019;padding:0 0 30px;text-align:center;border-bottom:4px solid var(--gold)}
+.xmas .night{display:block;width:100%;height:clamp(264px,32vw,440px);margin-bottom:-1px}
+.xmas .order tr:first-child td.v{white-space:nowrap;letter-spacing:-.02em}
+.xmas .hero h1{font-size:34px;color:#fffaf0;margin:8px 0 8px}
+.xmas .hero .meta{color:#f3d58c;font-size:15px;margin-top:8px}
+.xmas .sermon-card{background:#7d1826;border:1px solid #e0b84a;box-shadow:inset 0 0 0 4px #7d1826,inset 0 0 0 5px rgba(241,215,158,.45);padding:20px 16px;backdrop-filter:none;-webkit-backdrop-filter:none}
+.xmas .sermon-card .label{color:#f3d58c}
+.xmas .sermon-card .title{font-size:21px}
+.xmas h2{color:var(--navy);border-left-color:var(--red);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 36'%3E%3Cpath d='M29 21Q24 19 22 12Q17 14 14 8Q9 11 2 7Q6 13 5 18Q11 18 13 24Q18 20 29 21Z' fill='%23236b48'/%3E%3Cpath d='M31 21Q36 19 38 12Q43 14 46 8Q51 11 58 7Q54 13 55 18Q49 18 47 24Q42 20 31 21Z' fill='%231a5439'/%3E%3Cg fill='%23b3202f'%3E%3Ccircle cx='30' cy='19' r='5'/%3E%3Ccircle cx='24.5' cy='26.5' r='5'/%3E%3Ccircle cx='35.5' cy='26.5' r='5'/%3E%3C/g%3E%3Cg fill='%23fff' opacity='.75'%3E%3Ccircle cx='28.5' cy='17.3' r='1.2'/%3E%3Ccircle cx='23' cy='24.8' r='1.2'/%3E%3Ccircle cx='34' cy='24.8' r='1.2'/%3E%3C/g%3E%3C/svg%3E") right 10px center/46px auto no-repeat,linear-gradient(90deg,#dfebe0 0%,#eef4ec 65%,#f7f3e8 100%);padding-right:64px}
+.xmas .outline .lv1{color:var(--red)}
+.xmas .news li:before{background:var(--red)}
+.xmas .order td.k{color:var(--navy)}
+.xmas .ab-hero{background:linear-gradient(150deg,#123526,#1f5a41)}
+.xmas .btn{background:linear-gradient(180deg,#b32a3a,#8c1a28);box-shadow:0 3px 0 #5c0f19,0 6px 12px rgba(120,20,35,.22),inset 0 1px 0 rgba(255,255,255,.2)}
+.xmas .btn.line{background:linear-gradient(180deg,#fff,#f4f1e6);color:var(--navy);box-shadow:0 3px 0 #c3c9b8,0 6px 12px rgba(23,64,47,.12)}
+.xmas .toggle-all{background:var(--red)}
+.xmas .ab-two div:last-child span{background:var(--red)}
+.xmas .ab-two div:last-child{background:#f8e9e6}
+.xmas footer{background:#143a2b}
+@keyframes tw{50%{opacity:.15}}
+@keyframes sn{to{transform:translate(26px,540px)}}
+.xmas .tw{animation:tw 4s ease-in-out infinite}
+.xmas .sn{opacity:.75;animation:sn 12s linear infinite}
+@media (prefers-reduced-motion:reduce){.xmas .tw{animation:none}.xmas .sn{display:none}}
