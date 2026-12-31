@@ -33,3 +33,17 @@
 .nye .bless p{margin:0}.nye .bless small{display:block;color:#ffd884;margin-top:6px}
 .nye .bless b{display:block;margin-top:14px;color:#ffe3a6}
 @media (min-width:560px){.nye .hero{background-size:auto,auto,auto,auto,auto,auto,auto,auto,cover}}
+.nye .order tr.rd td{background:#fffaf0;padding:6px 16px 16px;border-left:4px solid var(--gold)}
+.nye .order tr:has(+ tr.rd) td{border-bottom:0;background:#fffaf0}
+.nye .order tr:has(+ tr.rd) td:first-child{border-left:4px solid var(--gold)}
+.nye .order tr:has(+ tr.rd) td.k{padding-left:6px}
+.nye .order tr:has(+ tr.rd) td.k.in{padding-left:16px}
+.nye tr.rd{scroll-margin-top:170px}
+.nye tr.rd p{margin:8px 0 0;line-height:1.75}
+.nye tr.rd .cap{font-family:"Noto Serif KR",serif;font-weight:700;color:var(--navy);margin-top:2px}
+.nye tr.rd .vs{padding-left:28px;margin-top:0}
+.nye tr.rd .say{margin-top:0}
+.nye tr.rd .say li:first-child{border-top:0}
+.nye tr.rd .greet{font-family:"Noto Serif KR",serif;font-weight:700;color:#8a3f12;font-size:17px;text-align:center}
+.nye .go{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.nye .go a{font-size:14px;text-decoration:none;color:var(--navy);background:#fff;border:1px solid var(--gold);border-radius:18px;padding:5px 12px}
